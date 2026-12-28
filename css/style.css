@@ -18,8 +18,6 @@ body {
   gap: 0.5rem;
   padding: 1rem;
   background-color: #0f4c5c;
-  justify-content: space-between;
-  align-items: center;
 }
 
 .site-name {
@@ -69,7 +67,8 @@ h2 {
   .site-header {
     flex-direction: row;
     column-gap: 1.5rem;
-
+    justify-content: space-between;
+    align-items: center;
   }
   .site-nav ul {
     column-gap: 1.5rem;
